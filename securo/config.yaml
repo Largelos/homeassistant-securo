@@ -1,5 +1,5 @@
 name: Securo
-version: "0.1.0"
+version: "0.1.1"
 slug: securo
 description: "Self-hosted personal finance with HTTPS and local data storage"
 url: https://github.com/Largelos/homeassistant-securo

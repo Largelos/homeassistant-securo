@@ -5,7 +5,7 @@
 
 ## Возможности
 
-- Использует готовые upstream-образы `securo-backend:0.29.0` и `securo-frontend:0.29.0`.
+- Использует готовые upstream-образы `securo-backend:0.30.0` и `securo-frontend:0.30.0`.
 - Один контейнер HAOS: Nginx, API, PostgreSQL 17 + pgvector, Redis, Celery worker/beat.
 - HTTPS с выбором сертификата и приватного ключа **PEM из `/ssl/`**.
 - Архитектуры `amd64` и `aarch64`; ориентир — минимум 2 ГБ свободной RAM.

@@ -1,5 +1,5 @@
 # Both stages use the same upstream release; no frontend/backend rebuilds.
-ARG SECURO_VERSION=0.29.0
+ARG SECURO_VERSION=0.30.0
 FROM ghcr.io/securo-finance/securo-frontend:${SECURO_VERSION} AS frontend
 FROM ghcr.io/securo-finance/securo-backend:${SECURO_VERSION}
 
@@ -30,5 +30,5 @@ CMD []
 LABEL io.hass.name="Securo" \
       io.hass.description="Securo personal finance app with HTTPS" \
       io.hass.type="addon" \
-      io.hass.version="0.1.0" \
+    io.hass.version="0.1.1" \
       org.opencontainers.image.source="https://github.com/Largelos/homeassistant-securo"
