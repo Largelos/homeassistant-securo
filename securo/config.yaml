@@ -1,0 +1,36 @@
+name: Securo
+version: "0.1.0"
+slug: securo
+description: "Self-hosted personal finance with HTTPS and local data storage"
+url: https://github.com/Largelos/homeassistant-securo
+arch:
+  - amd64
+  - aarch64
+startup: application
+boot: auto
+stage: experimental
+init: true
+timeout: 120
+backup: cold
+webui: "[PROTO:ssl]://[HOST]:[PORT:8080]"
+ports:
+  8080/tcp: 8443
+ports_description:
+  8080/tcp: Web interface (HTTPS by default)
+map:
+  - type: ssl
+    read_only: true
+options:
+  ssl: true
+  certfile: fullchain.pem
+  keyfile: privkey.pem
+  frontend_url: ""
+  worker_concurrency: 2
+  log_level: info
+schema:
+  ssl: bool
+  certfile: str
+  keyfile: str
+  frontend_url: str
+  worker_concurrency: int(1,4)
+  log_level: list(debug|info|warning|error)

@@ -1,0 +1,20 @@
+configuration:
+  ssl:
+    name: HTTPS
+    description: Включить TLS в Nginx. При ошибке сертификата приложение не запустится.
+  certfile:
+    name: PEM-сертификат
+    description: Имя или путь внутри /ssl, например fullchain.pem или /ssl/securo/fullchain.pem.
+  keyfile:
+    name: Приватный ключ PEM
+    description: Имя или путь внутри /ssl. Ключ без парольной защиты, соответствующий сертификату.
+  frontend_url:
+    name: Адрес приложения
+    description: "Обязательно: точный URL в браузере, например https://securo.example.org:8443. Без пути."
+  worker_concurrency:
+    name: Число фоновых процессов
+    description: От 1 до 4. Уменьшите до 1 на устройствах с небольшим объёмом памяти.
+  log_level:
+    name: Уровень журналирования
+network:
+  8080/tcp: Веб-интерфейс Securo (HTTPS при включённом SSL)

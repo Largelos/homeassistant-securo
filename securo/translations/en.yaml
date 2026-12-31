@@ -1,0 +1,20 @@
+configuration:
+  ssl:
+    name: HTTPS
+    description: Enable TLS in Nginx. Invalid certificates prevent startup.
+  certfile:
+    name: PEM certificate
+    description: Filename or path within /ssl, e.g. fullchain.pem or /ssl/securo/fullchain.pem.
+  keyfile:
+    name: PEM private key
+    description: Filename or path within /ssl. Must be an unencrypted key matching the certificate.
+  frontend_url:
+    name: Public application URL
+    description: "Required exact browser URL, e.g. https://securo.example.org:8443. No path."
+  worker_concurrency:
+    name: Background worker processes
+    description: Between 1 and 4. Use 1 on memory-constrained devices.
+  log_level:
+    name: Log level
+network:
+  8080/tcp: Securo web interface (HTTPS when SSL is enabled)
